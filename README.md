@@ -4,9 +4,9 @@ One-click RunPod Pod template: ComfyUI v0.50.0 with MiniMax H3 (MiniMaxAI, image
 
 ## Deploy
 
-[![Deploy on RunPod](assets/deploy-on-runpod.svg)](https://console.runpod.io/deploy?template=TEMPLATE_ID)
+[![Deploy on RunPod](assets/deploy-on-runpod.svg)](https://console.runpod.io/deploy?template=uzqw8snbk7)
 
-Template: https://console.runpod.io/deploy?template=TEMPLATE_ID
+Template: https://console.runpod.io/deploy?template=uzqw8snbk7
 
 ## What's inside
 
@@ -46,6 +46,9 @@ Models, outputs, inputs, workflows and logs live under `/workspace` (template de
 
 ## Measured test
 
-MEASURED
+Measured on 2026-12-29, SECURE A40 48 GB ($0.59/h), cold pod:
+
+- Pod rented 12:28:37 BKK, ComfyUI `/system_stats` first returned 200 at 12:32:56 BKK (~4 min 20 s, includes image pull). All six model files were present and both preloaded workflows were listed (identical to this repo) by ~12:33 BKK.
+- Text-to-video with the default preloaded `video_minimax_h3_t2v` workflow (default prompt, 16:9 at 0.4 MP = 864x480, duration 5 s, 20 steps, turbo off, latent upscale off): **488.2 s** from execution start to finish, including first model load. Output `video/MiniMax_H3_00001_.mp4`, 1.61 MB, H.264 864x480 + AAC stereo 32 kHz, 124 frames, 5.17 s.
 
 License: MIT (this repo). MiniMax H3 weights are under the MiniMax H3 Community License; ComfyUI is GPL-3.0.
